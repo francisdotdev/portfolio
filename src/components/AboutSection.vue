@@ -9,9 +9,7 @@
       <ScrollReveal animation="slide-in-left" :delay="100">
         <div class="about-avatar-wrapper">
           <div class="avatar-frame gradient-border">
-            <div class="avatar-placeholder">
-              <span class="avatar-initials gradient-text">FJB</span>
-            </div>
+            <img src="../assets/image.png" alt="Francis John Boncolmo" class="avatar-image" />
           </div>
           <!-- Stats -->
           <div class="about-stats">
@@ -79,6 +77,12 @@ import ScrollReveal from './ui/ScrollReveal.vue'
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .avatar-placeholder {

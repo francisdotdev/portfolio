@@ -16,7 +16,7 @@
           :href="link.href"
           class="nav-link"
           :class="{ active: activeSection === link.href.slice(1) }"
-          @click="closeMobile"
+          @click.prevent="scrollToSection(link.href)"
         >
           {{ link.label }}
         </a>
@@ -50,6 +50,15 @@ function scrollToTop() {
 
 function closeMobile() {
   mobileOpen.value = false
+}
+
+function scrollToSection(hash) {
+  closeMobile();
+  const el = document.querySelector(hash);
+  if (el) {
+    const top = el.getBoundingClientRect().top + window.scrollY - 80;
+    window.scrollTo({ top, behavior: 'smooth' });
+  }
 }
 
 function handleScroll() {

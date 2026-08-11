@@ -33,11 +33,11 @@
 
       <!-- CTA Buttons -->
       <div class="hero-actions animate-fade-up" style="animation-delay: 0.6s;">
-        <a href="#projects" class="btn-primary">
+        <a href="#projects" class="btn-primary" @click.prevent="scrollToSection('#projects')">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
           View Projects
         </a>
-        <a href="#contact" class="btn-outline">
+        <a href="#contact" class="btn-outline" @click.prevent="scrollToSection('#contact')">
           <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
           Contact Me
         </a>
@@ -69,6 +69,14 @@
 
 <script setup>
 import { personalInfo } from '@/data/portfolio.js'
+
+function scrollToSection(hash) {
+  const el = document.querySelector(hash);
+  if (el) {
+    const top = el.getBoundingClientRect().top + window.scrollY - 80;
+    window.scrollTo({ top, behavior: 'smooth' });
+  }
+}
 </script>
 
 <style scoped>

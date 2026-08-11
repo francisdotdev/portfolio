@@ -35,6 +35,7 @@ export const techStack = [
     category: 'Frontend',
     skills: [
       { name: 'Vue.js', icon: 'devicon-vuejs-plain' },
+      { name: 'React.js', icon: 'devicon-react-original' },
       { name: 'JavaScript', icon: 'devicon-javascript-plain' },
       { name: 'HTML5', icon: 'devicon-html5-plain' },
       { name: 'CSS3', icon: 'devicon-css3-plain' },
@@ -62,6 +63,9 @@ export const techStack = [
       { name: 'Git', icon: 'devicon-git-plain' },
       { name: 'GitHub', icon: 'devicon-github-original' },
       { name: 'VS Code', icon: 'devicon-vscode-plain' },
+      { name: 'Visual Studio', icon: 'devicon-visualstudio-plain' },
+      { name: 'Android Studio', icon: 'devicon-androidstudio-plain' },
+      { name: 'Laragon', icon: 'devicon-php-plain' },
       { name: 'Figma', icon: 'devicon-figma-plain' },
       { name: 'Postman', icon: 'devicon-postman-plain' },
     ],
@@ -71,14 +75,14 @@ export const techStack = [
 export const experience = [
   {
     role: 'IT Specialist',
-    company: 'La Consolacion College',
+    company: 'Liberty Commercial Center',
     location: 'Philippines',
     period: '2024 – Present',
-    description: 'Developing and maintaining internal web applications, managing IT infrastructure, and providing technical support for academic and administrative operations.',
+    description: 'Specializing in mobile, desktop, and web development to streamline business operations, including the creation of specialized PDT (Portable Data Terminal) applications.',
     highlights: [
-      'Built full-stack web applications using Vue.js + Laravel',
-      'Managed network infrastructure and server administration',
-      'Provided technical support and IT solutions',
+      'Built cross-platform mobile and desktop applications',
+      'Developed and maintained full-stack web applications',
+      'Developed specialized PDT applications for data collection',
     ],
   },
   {
