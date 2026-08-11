@@ -113,6 +113,22 @@ export const experience = [
 
 export const projects = [
   {
+    title: 'WMS – PO Receiving System',
+    subtitle: 'Liberty Commercial Center',
+    description: 'A web-based Warehouse Management System developed to support warehouse receiving operations. It allows authorized personnel to manage receiving data, upload MSR files, view receiving reports, generate Proof of Delivery (POD), and process report transmissions.',
+    tech: ['Vue.js', 'Laravel', 'MySQL', 'Laragon'],
+    features: [
+      'Manage receiving data and upload MSR files',
+      'Generate Proof of Delivery (POD)',
+      'View receiving reports and process transmissions',
+      'Integrated with WMS database and Android PDT application',
+    ],
+    challenge: 'Integrating the Android PDT (Portable Data Terminal) with the web application to accurately capture and reflect QR code scanning data from warehouse personnel in real-time.',
+    image: null,
+    liveUrl: null,
+    githubUrl: null,
+  },
+  {
     title: 'Student Portal & Scheduling System',
     subtitle: 'United Institute',
     description: 'A comprehensive student management portal with integrated class scheduling, enrollment tracking, and academic record management. Handles concurrent users and complex scheduling logic.',
